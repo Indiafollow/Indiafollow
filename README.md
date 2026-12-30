@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Manveer Baghel 👋
 
-<!--
-**Indiafollow/Indiafollow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [SMMView](https://smmview.in) — a social media marketing panel built and run from Khair, Aligarh, India.
 
-Here are some ideas to get you started:
+## About Me
+- 🚀 Founder & operator of SMMView (smmview.in)
+- 💻 Web developer — PHP, JavaScript, WordPress
+- 🌱 Currently learning Python, AI & Machine Learning
+- 🎬 Building apps and content tools; a Netflix-style app is in progress
+- 📍 Khair, Aligarh, Uttar Pradesh, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+PHP • JavaScript • HTML • CSS • WordPress • MySQL • Python (learning)
+
+## Featured Projects
+- SMMView — SMM panel platform (smmview.in)
+- Web apps and CMS projects in my repositories below
+
+## Connect
+- Website: https://smmview.in
+- Instagram: https://www.instagram.com/smmview.in_
