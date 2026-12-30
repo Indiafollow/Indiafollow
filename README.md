@@ -18,4 +18,4 @@ PHP • JavaScript • HTML • CSS • WordPress • MySQL • Python (learning
 
 ## Connect
 - Website: https://smmview.in
-- Instagram: https://www.instagram.com/smmview.in_
+- Instagram: [https://www.instagram.com/smmview.in_](https://www.instagram.com/smmview.in_)
